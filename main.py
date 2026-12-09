@@ -7,7 +7,7 @@ Standard library only; deterministic.
 
 import os
 
-LINE = "Out until Monday the 14th. My inbox is a beach right now: warm, empty, and ignoring everyone equally."
+LINE = "Out until Monday the 14th. The beach has taken over my inbox: warm, empty, and ignoring everyone equally."
 
 
 def main() -> None:
