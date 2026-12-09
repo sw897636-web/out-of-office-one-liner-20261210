@@ -1,8 +1,8 @@
-"""Out-of-Office One-Liner Showdown entry.
+"""Out-of-office one-liner entry.
 
 Writes a single out-of-office auto-reply line to
 $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt).
-Standard library only; deterministic.
+Standard library only; deterministic output.
 """
 
 import os
@@ -19,5 +19,6 @@ def main() -> None:
     print(path)
 
 
+# Run as a script: write the line and report where it landed.
 if __name__ == "__main__":
     main()
